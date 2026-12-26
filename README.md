@@ -50,9 +50,6 @@ unbuilt inbox concept remain separate.
 
 ## Notes
 
-- The page's original address <https://vanipy.com/konteks/> remains
-  compatible; the repository was renamed from konteks to kunjung without
-  replacing history, and old GitHub links redirect.
 - Built with public sources linked inline on the page; no personal data is
   published.
 
