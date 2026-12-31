@@ -53,6 +53,11 @@ unbuilt inbox concept remain separate.
 - Built with public sources linked inline on the page; no personal data is
   published.
 
+## Roadmap
+
+- [#1 Coverage: there is no page script to measure here](https://github.com/irvan-putra/kunjung/issues/1)
+
+
 ---
 
 Built with AI assistance (Instinct and others). Not everything has been reviewed by Irvan.
